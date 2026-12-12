@@ -2,9 +2,10 @@ config_version = 20
 
 [bar.default]
 capsule_group = []
+end = [ "tray", "notifications", "clipboard", "network", "bluetooth", "volume", "brightness", "battery", "session" ]
 reserve_space = false
 smart_auto_hide = true
-start = [ "launcher", "wallpaper", "workspaces", "current_2", "bar_2" ]
+start = [ "workspaces", "launcher", "wallpaper", "current_2", "bar_2", "media" ]
 
 [idle]
 behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]

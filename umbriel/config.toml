@@ -229,7 +229,7 @@ follows_mouse = "sloppy"
 
 # Applications and session
 "Mod+Return" = { action = "spawn kitty", repeat = false }
-"Mod" = "spawn noctalia msg panel-toggle launcher"
+"Mod+Space" = "spawn noctalia msg panel-toggle launcher"
 "Mod+W" = { action = "window-close", repeat = false }
 "Mod+E" = { action = "spawn luciole" }
 "Mod+B" = { action = "spawn helium-browser --password-store=gnome-libsecret" }
@@ -338,7 +338,7 @@ follows_mouse = "sloppy"
 "Mod+Shift+9" = "window-move-to-workspace --index 9"
 # Scratchpad
 "Mod+Shift+Space" = { action = "window-move-to-scratchpad", repeat = false }
-"Mod+Space" = "scratchpad-toggle"
+"Mod+Alt+Space" = "scratchpad-toggle"
 "Mod+Ctrl+Space" = { action = "window-restore-from-scratchpad", repeat = false }
 "Mod+Tab" = "scratchpad-focus-next"
 
